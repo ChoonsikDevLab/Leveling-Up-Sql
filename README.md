@@ -1,7 +1,7 @@
 # 실무에서 SQL을 다루는 기술 스터디
 
 [![Since](https://img.shields.io/badge/since-2025.09.21-333333.svg?style=flat-square)](https://github.com/ChoonsikDevLab/Leveling-Up-Sql)
-[![Until](https://img.shields.io/badge/until-2025.00.00-333333.svg?style=flat-square)](https://github.com/ChoonsikDevLab/Leveling-Up-Sql)
+[![Until](https://img.shields.io/badge/until-2026.01.10-333333.svg?style=flat-square)](https://github.com/ChoonsikDevLab/Leveling-Up-Sql)
 
 ![image](https://contents.kyobobook.co.kr/sih/fit-in/458x0/pdt/9791169214001.jpg)
 
